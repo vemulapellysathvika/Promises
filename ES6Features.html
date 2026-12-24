@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Features</title>
+</head>
+
+<body>
+    <script>
+
+
+        //1.De-structuring
+       // object De-structuring
+        let student = {
+            name: "Sathvika",
+            age: 25,
+            branch: "ECE"
+        };
+
+        let { name, age, branch } = student;
+        console.log(name);
+        console.log(age);
+        console.log(branch);
+
+        //Array De-structuring
+        let flowers = ["Tulip", "Rose", "Jasmine"];
+        let [fl1, fl2, fl3] = flowers;
+
+        console.log(fl1);
+        console.log(fl2);
+        console.log(fl3);
+
+
+        //2.Spread operator
+        //Combining Two Arrays
+
+        let a = [9, 25, 89,46];
+        let b = [23, 2, 8,7];
+
+        let c = [...a, ...b];
+        console.log(c);
+        console.log(c[3]);
+
+
+        //Combining Two Objects
+
+        let obj1 = {
+            name: "Sathvika",
+            age: 25
+        };
+
+        let obj2 = {
+            branch: "ECE",
+            college: "KITSW"
+        };
+
+        let result = { ...obj1, ...obj2 };
+
+        console.log(result);
+
+
+
+        //3.Rest parameter
+        //Adding Numbers
+
+        function add(...numbers) {
+            let sum = 0;
+
+            for (let i = 0; i < numbers.length; i++) {
+                sum = sum + numbers[i];
+            }
+
+            console.log(sum);
+        }
+
+        add(10, 20, 30);
+        add(10, 20, 30, 40, 50,80,100);
+
+
+
+
+        //4.Template Literals
+
+        let name1 = "Sathvika";
+        let age1 = 25;
+        let branch1 = "ECE";
+
+        console.log(`My name is ${name1}, I am ${age1} years old and my branch is ${branch1}`);
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
