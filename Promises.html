@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Promise Example</title>
+</head>
+
+<body>
+    <h1>JavaScript Promises</h1>
+
+    <script>
+
+        // creating promises
+
+        // let balance = 5000;
+        // let withdrawal = 3000;
+
+        // let result = new Promise((resolve, reject) => {
+
+        //     if (balance >= withdrawal) {
+        //         resolve("Withdrawal successful..!");
+        //     }
+        //     else {
+        //         reject("Insufficient balance..!");
+        //     }
+
+        // });
+
+        // result
+        //     .then((message) => {
+        //         console.log(message);
+        //     })
+        //     .catch((error) => {
+        //         console.log(error);
+        //     });
+
+       // fetch using promise
+       //  let promise = fetch("https://dummyjson.com/users");
+
+       //     console.log(promise);
+
+       //     promise
+       //         .then((item) => item.json())
+       //         .then((data) => console.log(data))
+       //         .catch((error) => console.log(error));
+
+      //Async Await with Fetch
+        async function getData() {
+
+            let response = await fetch("https://dummyjson.com/users");
+
+            let data = await response.json();
+
+            console.log(data.users);
+             console.log(data.users[0].id);
+
+        }
+
+        getData();
+    </script>
+
+</body>
+
+</html>
